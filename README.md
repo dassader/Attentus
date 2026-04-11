@@ -17,15 +17,6 @@ The app is built around set of Apple-native APIs:
 - Imports existing audio files
 - Can use the current calendar event title as record title
 
-## Permissions
-
-Attentus request access to:
-
-- Microphone
-- Screen Recording
-- Speech Recognition
-- Calendar
-
 ## Screenshots
 
 Live transcription with hover-to-translate:
